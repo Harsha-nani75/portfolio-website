@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Frontend Developer — Portfolio</title>
+    <meta name="description" content="Personal portfolio — projects, work experience, education, reviews and contact.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">your name</span>
+        </a>
+
+        <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" id="navToggle">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+
+        <nav class="site-nav" aria-label="Primary" id="primary-nav">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#articles">Articles</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="sun" aria-hidden="true">☀</span>
+          <span class="moon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" id="home">
+        <div class="container">
+          <h1 class="hero-title">Frontend Developer</h1>
+          <p class="hero-subtitle">html only with proper layout, no styling</p>
+        </div>
+      </section>
+
+      <section class="dashboard container" aria-label="Portfolio overview">
+        <aside class="sidebar">
+          <nav aria-label="Sidebar navigation">
+            <h2 class="sidebar-title">Projects</h2>
+            <ul class="link-list">
+              <li><a href="#projects">HTML Only Portfolio</a></li>
+              <li><a href="#projects">Calculator</a></li>
+              <li><a href="#projects">Quiz App</a></li>
+              <li><a href="#projects">Countdown Timer</a></li>
+              <li><a href="#projects">Product Upcoming Page</a></li>
+            </ul>
+          </nav>
+
+          <div class="sidebar-card">
+            <h3>Work Experience</h3>
+            <p class="muted">roadmap.sh<br>Solved all the frontend projects</p>
+            <a class="text-link" href="https://github.com/" target="_blank" rel="noopener">Visit my Profile</a>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>OpenSource Work</h3>
+            <p class="muted">Contributed to 50 opensource projects. Made my own projects with 200 GitHub Stars.</p>
+            <a class="text-link" href="https://github.com/" target="_blank" rel="noopener">Visit my GitHub Profile</a>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Education</h3>
+            <p class="muted">Graduated with 3.76 out of 4 CGPA. Won Acme Hackathon. Organized 30 sessions.</p>
+            <details>
+              <summary>Courses I took</summary>
+              <ul class="bulleted">
+                <li>Object Oriented Programming</li>
+                <li>Data Structures and Algorithms</li>
+                <li>Web Engineering</li>
+                <li>Artificial Intelligence</li>
+                <li>Human Computer Interaction</li>
+                <li>Computer Graphics</li>
+                <li>Database Management Systems</li>
+                <li>Distributed Database Systems</li>
+                <li>Discrete Mathematics</li>
+              </ul>
+            </details>
+          </div>
+        </aside>
+
+        <section class="content">
+          <div class="cards three-col" id="projects" aria-label="Project list">
+            <article class="card">
+              <h3>Projects</h3>
+              <ul class="link-list">
+                <li><a href="#">HTML Only Portfolio</a></li>
+                <li><a href="#">Calculator</a></li>
+                <li><a href="#">Quiz App</a></li>
+                <li><a href="#">Countdown Timer</a></li>
+                <li><a href="#">Product Upcoming Page</a></li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Work Experience</h3>
+              <div class="stack gap-sm">
+                <div>
+                  <h4 class="tight">roadmap.sh</h4>
+                  <p class="muted">Solved all the frontend projects</p>
+                  <a class="text-link" href="https://github.com/" target="_blank" rel="noopener">Visit my Profile</a>
+                </div>
+                <div>
+                  <h4 class="tight">OpenSource Work</h4>
+                  <p class="muted">Contributed to 50 opensource projects. Made my own projects with 200 GitHub Stars.</p>
+                  <a class="text-link" href="https://github.com/" target="_blank" rel="noopener">Visit my GitHub Profile</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <h3>Education</h3>
+              <p class="muted">Graduated with 3.76 out of 4 CGPA. Won Acme Hackathon. Organized 30 sessions.</p>
+              <h4 class="tight">Courses I took</h4>
+              <ul class="bulleted two-col">
+                <li>Object Oriented Programming</li>
+                <li>Data Structures and Algorithms</li>
+                <li>Web Engineering</li>
+                <li>Artificial Intelligence</li>
+                <li>Human Computer Interaction</li>
+                <li>Computer Graphics</li>
+                <li>Database Management Systems</li>
+                <li>Distributed Database Systems</li>
+                <li>Discrete Mathematics</li>
+              </ul>
+            </article>
+          </div>
+
+          <section class="reviews" aria-labelledby="reviews-title">
+            <h2 id="reviews-title">Reviews from my Teachers</h2>
+            <div class="review-grid">
+              <figure class="review">
+                <blockquote>
+                  John doe was a brilliant student; always stood out with his assignments.
+                </blockquote>
+                <figcaption>
+                  <span>Jane Doe</span>
+                  <span class="muted">Assistant Professor</span>
+                </figcaption>
+              </figure>
+              <figure class="review">
+                <blockquote>
+                  John doe was a brilliant student; always stood out with his assignments.
+                </blockquote>
+                <figcaption>
+                  <span>Jane Doe</span>
+                  <span class="muted">Assistant Professor</span>
+                </figcaption>
+              </figure>
+              <figure class="review">
+                <blockquote>
+                  John doe was a brilliant student; always stood out with his assignments.
+                </blockquote>
+                <figcaption>
+                  <span>Jane Doe</span>
+                  <span class="muted">Assistant Professor</span>
+                </figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="contact" id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            <form class="contact-form" action="#" method="post">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required>
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="btn" type="submit">Send Message</button>
+            </form>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© all rights reserved 2025</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
+
+
